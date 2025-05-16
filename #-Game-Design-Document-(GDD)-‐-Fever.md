@@ -1,4 +1,4 @@
-# Game Design Document (GDD) - Fever
+
 ## 1. Concept du Jeu
 ### Nom du jeu: Fever
 ### Genre: VR / Escape Game / Puzzle
