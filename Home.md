@@ -35,8 +35,10 @@ Le jeu est conçu pour offrir une expérience d’environ 20 à 30 minutes, en f
 ## 3. Pièces et Variantes
 ### Types de Pièces:
 Le jeu est composé de plusieurs salles qui représentent différentes étapes de la vie du personnage. Chaque salle contient des énigmes liées à son thème.
-### Salle d’introduction (Salle d’observation) : Une pièce rectangulaire entourée d'écrans diffusant une présentation. Une voix off robotique guide le joueur. L’occasion pour le joueur de choisir un objet qui va lui permettre de débloquer une future énigme autrement masquée.
-Salle de l’enfance : Une chambre d’enfant, remplie de jouets et d’objets personnels. Une ambiance sonore laisse entendre une discussion d’adultes étouffée.
+### Salle d’introduction (Salle d’observation) : 
+Une pièce rectangulaire entourée d'écrans diffusant une présentation. Une voix off robotique guide le joueur. L’occasion pour le joueur de choisir un objet qui va lui permettre de débloquer une future énigme autrement masquée.
+### Salle de l’enfance : 
+Une chambre d’enfant, remplie de jouets et d’objets personnels. Une ambiance sonore laisse entendre une discussion d’adultes étouffée.
 ### Salle de l’adolescence : Une salle de fête déserte avec lumières vives, téléphones et boissons dispersées.
 ### Salle adulte : Un bureau encombré de documents, une horloge défectueuse et une photo de famille retournée.
 ### Salle de fin : Une dernière salle où le joueur reçoit l'évaluation de son expérience / se réveil ?
@@ -107,7 +109,10 @@ L’histoire du personnage est découverte progressivement à travers les énigm
 **neutre:** Des réponses trouvées, mais un doute persiste.
 Le joueur doit réfléchir à ses actions et à leurs conséquences pour accéder à une issue positive.
 ## 10. Sound Design
-### Général: L’aspect visuel du jeu doit rester la dominante principale, le Sound Design doit renchérir l’aspect glauque tantôt plausible, mais souvent irréel du monde des rêves, apporter un contexte supplémentaire, discret mais présent.
-### Musique: La musique du jeu se veut extrêmement discrète, elle doit être présente et remarquée lorsque le joueur y prête attention, mais ne prend jamais le dessus dans le gameplay.
-### Fond Sonore: Apporte un contexte supplémentaire à la scène, le grondement de la dispute des parents, les moqueries des camarades de classe lors de la fête, les chuchotements et la pression du patron et des collègues lors de l’âge adulte.
+### Général: 
+L’aspect visuel du jeu doit rester la dominante principale, le Sound Design doit renchérir l’aspect glauque tantôt plausible, mais souvent irréel du monde des rêves, apporter un contexte supplémentaire, discret mais présent.
+### Musique: 
+La musique du jeu se veut extrêmement discrète, elle doit être présente et remarquée lorsque le joueur y prête attention, mais ne prend jamais le dessus dans le gameplay.
+### Fond Sonore: 
+Apporte un contexte supplémentaire à la scène, le grondement de la dispute des parents, les moqueries des camarades de classe lors de la fête, les chuchotements et la pression du patron et des collègues lors de l’âge adulte.
 
