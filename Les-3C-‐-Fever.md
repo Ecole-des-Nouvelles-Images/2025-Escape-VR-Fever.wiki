@@ -18,7 +18,8 @@ Légères variations de l’environnement pour simuler la nature instable du rê
 Effets de flou en réponse aux actions du joueur.
 Changements de perspectives subtils dans les couloirs labyrinthiques.
 Trompe l'œil.
-### Focus narratif: La mise en scène repose sur la découverte d’indices visuels et d’éléments du décor, évitant tout affichage d’interface intrusif.
+### Focus narratif: 
+La mise en scène repose sur la découverte d’indices visuels et d’éléments du décor, évitant tout affichage d’interface intrusif.
 # Controller
 L’interaction en VR repose sur des commandes intuitives et immersives :
 ### Déplacement :
